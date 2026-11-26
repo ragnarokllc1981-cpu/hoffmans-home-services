@@ -1,6 +1,6 @@
 # Google Business Profile setup: Hoffman's Home Services (DRAFT, not published)
 
-Jason creates and verifies this profile himself at https://business.google.com while signed in to ragnarokllc1981@gmail.com. Nothing below has been submitted to Google.
+Jason creates and verifies this profile himself at https://business.google.com while signed in to hello@cozyandcleanhome.com. Nothing below has been submitted to Google.
 
 ## 1. Business name
 **Hoffman's Home Services**. Enter it exactly like this, with no keywords or city added (Google's guidelines ban keyword stuffing in the name). The legal entity is Ragnarok LLC (DBA). Keep the LLC paperwork showing the DBA ready for verification.
@@ -37,8 +37,8 @@ Type each one into the category box and only pick an exact match from the dropdo
 - Homeowner / maintenance inspection
 
 ## 7. Photos checklist
-- [ ] Logo (square, at least 250×250)
-- [ ] Cover photo (1080×608 or larger, landscape)
+- [x] Logo (square, at least 250×250) — docs/gbp-photos/hoffmans-logo.png (1000×1000)
+- [x] Cover photo (1080×608 or larger, landscape) — docs/gbp-photos/hoffmans-cover.png (1600×900)
 - [ ] Jason at work during an inspection (no customer faces)
 - [ ] Inspection tools: moisture meter, flashlight, ladder, outlet tester, thermal camera if he uses one
 - [ ] Sample report pages (with customer info blurred)
@@ -61,7 +61,7 @@ New profiles have to be verified. Google offers whichever methods it decides fit
 
 **Postcard:** mailed to the private business address. It usually arrives in about 5–14 days. Enter the code it contains. Don't change the name, address, or category while you're waiting.
 
-Have ready: the DBA filing for Ragnarok LLC dba Hoffman's Home Services, the ICA certificate, proof of insurance, a business card or invoice with the name on it, and a phone with the Google Maps app signed in to ragnarokllc1981@gmail.com.
+Have ready: the DBA filing for Ragnarok LLC dba Hoffman's Home Services, the ICA certificate, proof of insurance, a business card or invoice with the name on it, and a phone with the Google Maps app signed in to hello@cozyandcleanhome.com.
 
 ## 9. Phone number
 Hoffman's uses its own Google Voice number, **313-489-1202** (set up 2026-11-08), on the profile, the website, and directory listings. Don't use Cozy & Clean's number here: two Business Profiles sharing a number can be treated as duplicates.

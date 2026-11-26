@@ -16,7 +16,7 @@ export default [
   },
   {
     // Puppeteer scripts run callbacks inside the page, so they also see browser globals
-    files: ['scripts/check-cities.js', 'scripts/screenshot.js', 'scripts/render-images.js'],
+    files: ['scripts/check-cities.js', 'scripts/screenshot.js', 'scripts/render-images.js', 'docs/gbp-photos/render.mjs'],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
   {
