@@ -86,7 +86,7 @@ form.addEventListener('submit', async e => {
       'Preferred Date': data.preferredDate || '(none)', 'Address / Details': data.message || '(none)',
       'Page': location.href, 'Submitted At': new Date().toLocaleString('en-US', { timeZone: 'America/Detroit' }) + ' ET',
     };
-    const res = await fetch('https://formsubmit.co/ajax/ragnarokllc1981@gmail.com', {
+    const res = await fetch('https://formsubmit.co/ajax/jason@hoffmanshomeservices.com', {
       method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload),
     });
     const out = await res.json().catch(() => ({}));
@@ -95,6 +95,6 @@ form.addEventListener('submit', async e => {
     status.textContent = "Got it! We'll reach out within one business day.";
   } catch (err) {
     status.className = 'sm:col-span-2 text-sm text-ember';
-    status.textContent = `${err.message}. You can also call 313-489-1202 or email ragnarokllc1981@gmail.com.`;
+    status.textContent = `${err.message}. You can also call 313-489-1202 or email jason@hoffmanshomeservices.com.`;
   }
 });

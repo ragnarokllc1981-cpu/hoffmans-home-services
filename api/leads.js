@@ -53,7 +53,7 @@ export default async function handler(req, res) {
     `Page: ${lead.page || '(unknown)'}`, `Submitted At: ${new Date().toLocaleString('en-US', { timeZone: 'America/Detroit' })} ET`,
   ].join('\n');
   try {
-    await gmailSend({ to: process.env.LEAD_EMAIL || 'ragnarokllc1981@gmail.com', replyTo: lead.email, subject: `[Booking Request] ${service} - ${lead.name}`, text });
+    await gmailSend({ to: process.env.LEAD_EMAIL || 'jason@hoffmanshomeservices.com', replyTo: lead.email, subject: `[Booking Request] ${service} - ${lead.name}`, text });
     res.status(201).json({ ok: true });
   } catch (err) {
     console.error('[leads] send failed', err.message);
