@@ -17,6 +17,13 @@ for (const c of cities) {
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <!-- Google tag (Google Ads account 779-221-4098) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5NZXV4NG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(c.title)}</title>
   <meta name="description" content="${esc(c.description)}" />
