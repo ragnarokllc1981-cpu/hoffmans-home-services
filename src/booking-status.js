@@ -4,7 +4,7 @@ import './style.css';
 import { createIcons, CircleCheck, CalendarDays, MapPin, Banknote, Clock, Phone, CircleAlert, LoaderCircle, CreditCard } from 'lucide';
 
 const API = (import.meta.env.VITE_BOOKING_API || 'https://home-inspection-app-pi.vercel.app/api/public/booking').replace(/\/+$/, '');
-const PHONE = '313-489-1202';
+const PHONE = '313-909-2968';
 const root = /** @type {HTMLElement} */ (document.getElementById('booking-status'));
 const mode = root.dataset.mode; // "thanks" | "book"
 const params = new URLSearchParams(location.search);
@@ -32,7 +32,7 @@ function show(p) {
     <p class="mt-6 max-w-xl text-lg font-extralight text-zinc-300">${p.lead}</p>
     ${p.card ? `<div class="mt-8 rounded-2xl border border-zinc-800 bg-zinc-950 px-6 py-2 shadow-[0_24px_48px_-24px_rgba(0,0,0,0.8)]">${p.card}</div>` : ''}
     <div class="mt-8 flex flex-wrap gap-4">${p.actions || ''}
-      <a href="tel:+13134891202" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 px-6 py-3.5 font-semibold hover:border-volt hover:text-volt transition"><i data-lucide="phone" class="w-4 h-4"></i>${PHONE}</a>
+      <a href="tel:+13139092968" class="inline-flex items-center gap-2 rounded-xl border border-zinc-600 px-6 py-3.5 font-semibold hover:border-volt hover:text-volt transition"><i data-lucide="phone" class="w-4 h-4"></i>${PHONE}</a>
     </div>`;
   icons();
 }

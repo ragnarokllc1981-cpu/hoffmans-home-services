@@ -179,10 +179,10 @@ async function submit(/** @type {SubmitEvent} */ e) {
       say(out.error || 'Sorry, that time was just taken. Please pick another.');
       $('bk-days').scrollIntoView({ behavior: 'smooth', block: 'center' });
     } else {
-      say(out.error || 'Something went wrong. Please try again, or call 313-489-1202.');
+      say(out.error || 'Something went wrong. Please try again, or call 313-909-2968.');
     }
   } catch {
-    say('We couldn’t reach the booking system. Please try again, or call 313-489-1202.');
+    say('We couldn’t reach the booking system. Please try again, or call 313-909-2968.');
   }
   state.sending = false;
   btn.disabled = false;
