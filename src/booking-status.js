@@ -46,9 +46,36 @@ function details(b) {
     + row('clock', 'Due at the inspection', balance);
 }
 
+let reported = false;
+/**
+ * Tell Google Ads about a paid booking. The "Booking completed" conversion fires on a tagged view of /book/thanks,
+ * so the tag is loaded here, once, with the real price. The short reference stops a refresh counting twice, and
+ * page_location leaves out the booking id because that id opens the customer's booking page.
+ * @param {any} b
+ */
+function reportBooking(b) {
+  if (mode !== 'thanks' || reported || !(b.paid_cents > 0)) return;
+  reported = true;
+  const w = /** @type {any} */ (window);
+  w.dataLayer = w.dataLayer || [];
+  w.gtag = function () { w.dataLayer.push(arguments); };
+  w.gtag('set', {
+    page_location: 'https://hoffmanshomeservices.com/book/thanks/',
+    value: b.price_cents / 100,
+    currency: 'USD',
+    transaction_id: String(b.id).slice(0, 8)
+  });
+  w.gtag('js', new Date());
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5NZXV4NG';
+  document.head.append(tag);
+}
+
 /** @param {any} b */
 function render(b) {
   if (b.status === 'confirmed' || b.status === 'completed') {
+    reportBooking(b);
     return show({
       icon: 'circle-check', tone: 'volt', kicker: 'Payment received', title: 'You’re booked.',
       lead: 'Your inspection is confirmed and a confirmation email is on its way. We’ll send a reminder the day before. Please make sure the electrical panel, furnace, water heater, attic access and crawlspace are reachable, and that utilities are on.',
