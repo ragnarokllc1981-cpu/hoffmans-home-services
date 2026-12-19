@@ -1,6 +1,7 @@
 // /book/thanks/ (after Stripe payment) and /book/ (payment cancelled, hold expired, or link reopened).
 // Reads ?booking=<id> and asks the inspection app's public booking API for the status.
 import './style.css';
+import './analytics.js';
 import { createIcons, CircleCheck, CalendarDays, MapPin, Banknote, Clock, Phone, CircleAlert, LoaderCircle, CreditCard } from 'lucide';
 
 const API = (import.meta.env.VITE_BOOKING_API || 'https://home-inspection-app-pi.vercel.app/api/public/booking').replace(/\/+$/, '');
