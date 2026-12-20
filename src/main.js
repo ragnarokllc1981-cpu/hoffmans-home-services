@@ -1,5 +1,6 @@
 import './style.css';
 import './analytics.js';
+import './phone-tap.js';
 import { renderIcons } from './icons.js';
 import { animate, inView, stagger } from 'motion';
 import fallback from './services.fallback.json';
